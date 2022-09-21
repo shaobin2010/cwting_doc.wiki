@@ -8,13 +8,13 @@
 <body>
 <!--StartFragment--><h2 id="数据类型" style="font-weight: bold; margin: 35px 0px 16px; padding: 10px 0px 0.3em; -webkit-tap-highlight-color: transparent; font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; table-layout: fixed; word-break: break-all; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-stretch: inherit; font-size: 1.75em; line-height: 1.25; border-bottom: 1px solid rgb(234, 236, 239); color: rgb(51, 51, 51); text-align: start; text-indent: 0px; text-transform: none; white-space: normal; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; box-sizing: border-box; text-size-adjust: none; -webkit-font-smoothing: antialiased; orphans: 3; widows: 3; break-after: avoid; letter-spacing: 0.2px;">数据类型</h2>
 
-数据类型 | 描述和要求
--- | --
-BYTE | 无符号一字节整数
-WORD | 无符号二字节整数  网络字节序
-DWORD | 无符号四字节整数 网络字节序
-BYTE[n] | n字节的十六进制数
-STRING | 字符串
+数据类型 | 描述和要求 | 备注
+-- | -- | --
+BYTE | 无符号一字节整数 |
+WORD | 无符号二字节整数 | 网络字节序
+DWORD | 无符号四字节整数 | 网络字节序
+BYTE[n] | n字节的十六进制数 |
+STRING | 字符串 |
 
 <!--EndFragment-->
 </body>
