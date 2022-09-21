@@ -42,7 +42,6 @@ deviceShard | 终端下载软件包的每个分片的大小，单位为byte，�
 </body>
 </html>
 
-**SupportSourceVersion的字段说明**
 <html>
 <body>
 <!--StartFragment--><p style="margin: 0px 0px 0.85em; padding: 0px; -webkit-tap-highlight-color: transparent; font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; table-layout: fixed; word-break: break-all; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-weight: 400; font-stretch: inherit; font-size: 14px; line-height: 1.8; color: rgb(51, 51, 51); text-align: start; text-indent: 0px; text-transform: none; white-space: normal; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; box-sizing: border-box; text-size-adjust: none; -webkit-font-smoothing: antialiased; orphans: 3; widows: 3; letter-spacing: 0.2px;">SupportSourceVersion的字段说明</p>
@@ -76,3 +75,10 @@ UpgradeDesc.json文件模板如下：
 }
 
 ```
+3. 选中`DM`和`linux`文件夹，使用winRAR等压缩工具打包成`ZIP格式`的压缩包`package.zip`（注意package.zip下不能包含package这层目录，如图8-1-3所示。不能压缩成其他格式例如rar然后在手动修改文件类型为zip）
+![image](https://user-images.githubusercontent.com/4919488/191540022-a29a0a48-f0c7-400b-b63d-d40ab3122224.png)
+
+4. 选中`package.zip`，`再次`使用7-ZIP等压缩工具`打包成ZIP格式`的压缩包`package.zip`（注意，这里是将package.zip再次压缩打包，形成双层zip文件包）
+![image](https://user-images.githubusercontent.com/4919488/191540055-b72491ac-2c88-492c-90a7-92ac3781b3c4.png)
+![image](https://user-images.githubusercontent.com/4919488/191540090-f7ab028e-d5c9-4b5f-ab5f-df6e2c9e84ea.png)
+
