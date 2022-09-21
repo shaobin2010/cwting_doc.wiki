@@ -15,7 +15,7 @@
 * 需要将所有要在升级时传给设备的软件版本文件都打成一个升级文件
 * 软件包文件名称不支持包含中文字符
 #### 制作设备升级版本包：
-1。 新建文件夹命名为"DM"，在DM文件夹下创建`设备系统类型`文件夹，例如嵌入式设备通常采用"linux"，将厂商发布的软件包描述文件"UpgradeDesc.json"文件至于"linux"目录下，参见下图：
+1. 新建文件夹命名为"DM"，在DM文件夹下创建`平台类型类型`文件夹，例如嵌入式设备通常采用"linux"，将厂商发布的软件包描述文件"UpgradeDesc.json"文件至于"linux"目录下，参见下图：
 ![image](https://user-images.githubusercontent.com/4919488/191538372-0ebcc889-09e7-4760-96f1-40bb47900534.png)
 UpgradeDesc.json文件字段说明参见下表，文件编码格式为UTF-8无BOM。
 <html>
@@ -41,3 +41,38 @@ deviceShard | 终端下载软件包的每个分片的大小，单位为byte，�
 <!--EndFragment-->
 </body>
 </html>
+
+**SupportSourceVersion的字段说明**
+<html>
+<body>
+<!--StartFragment--><p style="margin: 0px 0px 0.85em; padding: 0px; -webkit-tap-highlight-color: transparent; font-family: &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; table-layout: fixed; word-break: break-all; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-weight: 400; font-stretch: inherit; font-size: 14px; line-height: 1.8; color: rgb(51, 51, 51); text-align: start; text-indent: 0px; text-transform: none; white-space: normal; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; box-sizing: border-box; text-size-adjust: none; -webkit-font-smoothing: antialiased; orphans: 3; widows: 3; letter-spacing: 0.2px;">SupportSourceVersion的字段说明</p>
+
+字段名 | 字段描述 | 是否必填
+-- | -- | --
+swVersion | 支持用于升级此版本包的设备源软件版本号。支持通配符配置，*代表匹配任意0~n个字符，?代表匹配单个任意字符 | 是
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
+2. 在与"DM"同级目录下创建`平台类型`文件夹，例如"linux"，该文件夹名称必须同步骤1中的平台类型文件夹一致，将厂商软件包至于该目录，参见下图
+![image](https://user-images.githubusercontent.com/4919488/191539139-4fa3d524-1a41-45c1-b681-12c5c1232c32.png)
+
+UpgradeDesc.json文件模板如下：
+```
+{
+"specVersion": "1.0",
+"fileName": "ExamplePackage_V1.0.xx",
+"packageType": "softwarePackage",
+"version": "V1.0",
+"deviceType": "BikeLock",
+"manufacturerName": "ofo",
+"model": "twx2",
+"protocolType":"CoAP",
+"description":"Test software package",
+"versionCheckCode":"e4",
+"deviceShard":"128",
+"date":"2017-08-11"
+}
+
+```
