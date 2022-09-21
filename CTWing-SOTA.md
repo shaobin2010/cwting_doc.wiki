@@ -1,1 +1,1 @@
-Welcome to the cwting_doc wiki!
+由于通讯模块和Host MCU都需要升级固件，因此定义了`FOTA`和`SOTA`.
